@@ -1,0 +1,35 @@
+Desired stdout:
+OK
+OK
+FOUND a 1 5
+OK
+FOUND a 1 10
+OK
+NOTFOUND
+OK
+NOTFOUND
+OK
+FOUND c 3 3
+Notice there are 11 output lines, which correspond to 11 lifecycle commands testing:
+
+Inserting a (OK)
+
+Inserting another record (OK)
+
+Getting a → FOUND a 1 5
+
+Updating a → OK
+
+Getting a → FOUND a 1 10
+
+Deleting a → OK
+
+Getting a after deletion → NOTFOUND
+
+Deleting an already-deleted or nonexistent key → OK (or inserting/deleting b)
+
+Getting that missing key → NOTFOUND
+
+Inserting c (OK)
+
+Getting c → FOUND c 3 3
